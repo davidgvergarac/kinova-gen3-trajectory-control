@@ -1,0 +1,13 @@
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.original
+*.mexw64
+*.mexa64
+*.pdb
+*.lib
+*.a
+.vscode/
+Thumbs.db
+.DS_Store
